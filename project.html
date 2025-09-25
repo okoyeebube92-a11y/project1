@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+    header, nav, footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    section {
+      padding: 2rem;
+    }
+    footer {
+      margin-top: 20px;
+    }
+    form {
+      display: flex;
+      max-width: 400px;
+    }
+    form input, form textarea, form button {
+      margin-bottom: 1rem;
+      padding: 0.5rem;
+    }
+    table {
+      width: 60%;
+    }
+    table, th, td {
+      border: 1px solid #333;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navbar -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Welcome</h2>
+    <p>Hello! I’m Okoye Ebube, and this is my portfolio page.</p>
+    <img src="freepik__the-style-is-candid-image-photography-with-natural__31007-removebg-preview.png" alt="">
+    <video width="400" controls>
+      <source src="machala.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am passionate about web development and design.</p>
+    <ul>
+      <li>Creative problem solver</li>
+      <li>Front-end developer</li>
+      <li>Team player</li>
+    </ul>
+    <audio controls>
+      <source src="Iframe DJ Tunez - PAMI Ft Wizkid, Adekunle Gold & Omah Lay (Official Music Video) [-M48P5sj-RE].mp3" type="audio/mp3">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <!-- Work Section -->
+  <section id="work">
+    <h2>My Work</h2>
+    <p>Here are some projects I have worked on:</p>
+    <ol>
+      <li>Portfolio Website</li>
+      <li>E-commerce Store</li>
+      <li>Blog Platform</li>
+    </ol>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>Here is a summary of my experience:</p>
+    <table>
+      <tr>
+        <th>Year</th>
+        <th>Role</th>
+        <th>Company</th>
+      </tr>
+      <tr>
+        <td>2023</td>
+        <td>Front-End Developer</td>
+        <td>Tech Corp</td>
+      </tr>
+      <tr>
+        <td>2024</td>
+        <td>Web Designer</td>
+        <td>Creative Studio</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required ></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Portfolio | Built with HTML</p>
+  </footer>
+
+</body>
+</html>
